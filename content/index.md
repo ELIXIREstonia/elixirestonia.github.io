@@ -227,16 +227,6 @@ data-added-date="2026-08-24">
 
 <div class="tile-grid">
 <text-tile
-title="Online: R for data science"
-description="This intermediate-level course builds on prior R knowledge and covers topics ranging from programming concepts to an introduction to machine learning. Through theoretical introductions and practical exercises based on real-life research examples, participants will learn techniques for automating analyses, data normalisation, clustering, statistical modelling and functional enrichment."
-link="https://www.liverpool.ac.uk/computational-biology-facility/events/r-data-science/"
-dates="Date: 1 - 4 December 2026"
-data-deadline-date="2026-12-01">
-</text-tile>
-</div>
-
-<div class="tile-grid">
-<text-tile
 title="Material: Guidebook: The CARE Principles and Data Ethics: A practical guide for SSH researchers in The Netherlands"
 description="This guidebook introduces the CARE Principles and explores their relevance for Indigenous data governance and other vulnerable communities. It provides early-career researchers with practical guiding questions, examples, and best practices to help them apply CARE and CARE-informed approaches when making decisions about research data sharing."
 materials="https://doi.org/10.5281/zenodo.17588886"
@@ -292,28 +282,6 @@ description="The Data Curation Network (DCN) developed the standardized CURATE(D
 materials="https://z.umn.edu/curate"
 materialstext="CURATE(D) Checklist"
 data-added-date="2026-09-07">
-</text-tile>
-</div>
-
-<div class="tile-grid">
-<text-tile
-title="Germany: Microbial metagenomics: a 360º approach"
-description="This hands-on course combines experimental and computational methods for studying microbial communities, from environmental sampling and DNA extraction from soil and water to sequencing and in silico data analysis. Participants will learn metabarcoding with third-generation sequencing (Nanopore/PacBio), phage genomics and single-cell approaches, along with bioinformatics covering genome assembly, MAG reconstruction, functional annotation and statistical analysis. The course is aimed at advanced PhD students and early postdoctoral researchers."
-link="https://www.embl.org/about/info/course-and-conference-office/events/met27-01/"
-deadline="Registration deadline: 30 November 2026"
-dates="Date: 5 - 12 April 2027"
-data-deadline-date="2026-12-01">
-</text-tile>
-</div>
-
-
-<div class="tile-grid">
-<text-tile
-title="Germany: Introduction to Deep Learning 2026"
-description="This three-day course gives an overview of deep learning with bioinformatics examples, covering exploratory data analysis and data preprocessing, model architectures and training procedures, and the evaluation and visualization of results. Participants learn to implement and train neural networks with Keras and get an introduction to Large Language Models and pre-trained models in biology. Good knowledge of Python and the Linux terminal is required."
-link="https://www.denbi.de/training-courses-2026/2153-introduction-to-deep-learning-2026"
-dates="Date: 30 November - 2 December 2026"
-data-deadline-date="2026-11-30">
 </text-tile>
 </div>
 
