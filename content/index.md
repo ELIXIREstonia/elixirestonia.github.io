@@ -359,17 +359,6 @@ data-deadline-date="2026-12-05">
 
 <div class="tile-grid">
 <text-tile
-title="Switzerland: Introduction to Spatial Transcriptomics Data Analysis"
-description="This course introduces the analysis of sequencing-based and imaging-based spatially resolved transcriptomics data, combining theoretical background with hands-on exercises, mostly in R/Bioconductor. It covers experimental design, data preprocessing and downstream analysis, so participants can run their own analyses and interpret the results biologically."
-link="https://www.sib.swiss/training/course/20261208_ISTDA"
-deadline="Registration deadline: 1 December 2026"
-dates="Date: 8 - 10 December 2026"
-data-deadline-date="2026-12-02">
-</text-tile>
-</div>
-
-<div class="tile-grid">
-<text-tile
 title="Hybrid: In situ structural biology: bridging molecular mechanisms with system-wide approaches"
 description="This conference covers in situ structural biology, which studies the structure and function of macromolecular complexes inside intact cells and multicellular systems. It brings together cryo-electron tomography, fluorescence microscopy, mass spectrometry and computational modelling, with a particular focus this year on system-wide approaches and how they combine with other methods. It is open to experts and early-career researchers across the life sciences."
 link="https://www.embl.org/about/info/course-and-conference-office/events/iss27-01/"
