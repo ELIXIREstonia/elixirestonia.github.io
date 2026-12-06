@@ -14,7 +14,7 @@ hide:
 * __02.04.2026__ - [Data Visualisation with RStudio](../news/posts/2026/Data_visualisation_RStudio_02-04.md)
 * __08.04.2026__ - [Bring your own DMP workshop](../news/posts/2026/BYO_DMP_08-04.md)
 * __09.04.2026__ - [Andmehaldus projektijuhtidele](../news/posts/2026/data_management_project_managers.md)
-* __14.04.2026__ - [Introduction to Exploratory Data Analysis (EDA) with R](../news/posts/2026/EDA_1404.md) - CANCELLED
+* __14.04.2026__ - [Introduction to Exploratory Data Analysis (EDA) with R](../news/posts/2026/EDA_1404.md) - Cancelled
 * __23.04.2026- 24.04.2026__ - [Introduction to statistics with R](../news/posts/2026/intro-statistics_R.md) - Cancelled
 * __25.05.2026- 26.05.2026__ - [Python Basics (in Prague)](https://www.elixir-czech.cz/events/python-basics-05-2026)
 * __26.05.2026- 04.06.2026__ - [Training on FAIR Principles in Data Management (for Kyiv School of Economics, BRIDGE project)](../news/posts/2026/FAIR_principles_data_Management_BRIDGE.md)
@@ -23,7 +23,11 @@ hide:
 * __29.09.2026__ - [Data Visualization with AI Tools](../news/posts/2026/padevuspaev_2909.md) during Competence day "AI at the university: skills, responsibility and critical choices"
 * __13.10.2026__ - [ELIXIR Estonia Coffee Morning: research support drop-in](../news/posts/2026/coffee_morning.md) online
 * __27.10.2026__ [ELIXIR Estonia Coffee Morning: research support drop-in](../news/posts/2026/coffee_morning.md) in-person
-
+* __4.11.2026__ -  [Data Management Plan Consultation](../news/posts/2026/DMP_consult_04-11.md) online
+* __10.11.2026__ - [ELIXIR Estonia Coffee Morning: research support drop-in](../news/posts/2026/coffee_morning.md) online
+* __24.11.2026__ - [ELIXIR Estonia Coffee Morning: research support drop-in](../news/posts/2026/coffee_morning.md) in-person
+* __25.11.2026__ - [Crash Course in Data Management](../news/posts/2026/Crash_course_DM_25-11.md) online
+* __1.12.2026__ - [Data Management Plan Consultation](../news/posts/2026/DMP_consult_01-12.md) Cancelled
 
 ## 2025
 
