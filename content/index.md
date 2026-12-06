@@ -338,17 +338,6 @@ data-added-date="2026-10-19">
 
 <div class="tile-grid">
 <text-tile
-title="United Kingdom: Statistics with R"
-description="This in-person workshop gives practical examples of how to run the most widely used statistical tests in R, and explains the core idea behind each test so you can apply the same approach to others. It is aimed at health-sector staff (clinical, administrative or academic) who need to run statistical tests on large datasets. You need basic statistics and basic R/RStudio skills, and you must complete the online module Statistics with R before attending."
-link="https://estore.kcl.ac.uk/conferences-and-events/academic-faculties/faculty-of-life-sciences-medicine/school-of-basic-and-medical-biosciences/centre-for-gene-therapy-regenerative-medicine/part-2-statistics-with-r-december-2026"
-deadline="Registration deadline: 4 December 2026"
-dates="Date: 8 December 2026"
-data-deadline-date="2026-12-05">
-</text-tile>
-</div>
-
-<div class="tile-grid">
-<text-tile
 title="Hybrid: In situ structural biology: bridging molecular mechanisms with system-wide approaches"
 description="This conference covers in situ structural biology, which studies the structure and function of macromolecular complexes inside intact cells and multicellular systems. It brings together cryo-electron tomography, fluorescence microscopy, mass spectrometry and computational modelling, with a particular focus this year on system-wide approaches and how they combine with other methods. It is open to experts and early-career researchers across the life sciences."
 link="https://www.embl.org/about/info/course-and-conference-office/events/iss27-01/"
