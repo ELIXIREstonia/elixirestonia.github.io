@@ -247,16 +247,6 @@ data-added-date="2026-08-25">
 
 <div class="tile-grid">
 <text-tile
-title="The Netherlands: Dynamic Modeling in Systems Biology"
-description="Living organisms exhibit remarkable hierarchical complexity that cannot be understood through data collection alone. This course provides theoretical and hands-on training in building, simulating, and analyzing mathematical models of biological systems, with particular attention to numerical optimization and connecting model predictions with experimental data."
-link="https://www.dtls.nl/courses/dynamic-modeling-in-systems-biology-2026/"
-dates="Date: 7 - 11 December 2026"
-data-deadline-date="2026-12-07">
-</text-tile>
-</div>
-
-<div class="tile-grid">
-<text-tile
 title="Material: Working with hard-to-share data?"
 description="Researchers in the social sciences and humanities often work with data that cannot easily be shared due to ethical, cultural, commercial or practical constraints. Developed through the Beyond Personal Data project, these guidebooks and openly licensed training materials offer practical guidance for responsibly sharing sensitive data, including field notes, using secure environments, and applying the CARE principles."
 materials="https://dans.knaw.nl/en/news/working-with-hard-to-share-data/"
