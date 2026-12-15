@@ -10,9 +10,17 @@ in Paris, and locally in Estonia. Internationally we train people how to use
 ELIXIR Estonia services in their research setting. Locally we train with
 hands-on courses in the life science community on various topics.
 
-## Free autumn courses 2026 by ELIXIR Estonia
+## Free courses in 2027 by ELIXIR Estonia
 
-8.12.2026 [ELIXIR Estonia Coffee Morning: research support drop-in](../news/posts/2026/coffee_morning.md) online
+[ELIXIR Estonia Coffee Morning: research support drop-in](news/posts/2027/coffee_morning_2027.md). All sessions are on **Tuesdays, 09:30–10:30** in 2027.
+
+**In person** at room 2049, Delta building, Narva mnt 18, Tartu:
+
+5 Jan · 16 Feb · 16 Mar · 13 Apr · 11 May · 22 Jun
+
+**Online** via [Zoom](https://ut-ee.zoom.us/j/97192364928?pwd=yCg95Kr2U9tSAbSbIXLCWsRe6zXgl2.1):
+
+19 Jan · 2 Mar · 30 Mar · 27 Apr · 25 May
 
 ## We are willing to train researchers on the following topics:
 

@@ -28,6 +28,7 @@ hide:
 * __24.11.2026__ - [ELIXIR Estonia Coffee Morning: research support drop-in](../news/posts/2026/coffee_morning.md) in-person
 * __25.11.2026__ - [Crash Course in Data Management](../news/posts/2026/Crash_course_DM_25-11.md) online
 * __1.12.2026__ - [Data Management Plan Consultation](../news/posts/2026/DMP_consult_01-12.md) Cancelled
+* __8.12.2026__ -  [ELIXIR Estonia Coffee Morning: research support drop-in](../news/posts/2026/coffee_morning.md) online
 
 ## 2025
 
